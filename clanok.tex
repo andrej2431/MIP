@@ -49,7 +49,7 @@
 
 \pagestyle{headings}
 
-\title{Prehľadový článok}
+\title{PASS: Personalizovaný asistent sústredenia študentov}
 \author{Martina Bublincová\\
 	Ján Danečko\\
 	Andrej Thomas Dobrev\\
@@ -62,20 +62,6 @@
 
 \begin{document}
 \maketitle
-\thispagestyle{empty}
-\newpage
-
-\section{Názov projektu}
-
-Personalizovaný asistent sústredenia študentov
-
-\section{Akronym}
-
-PASS
-
-\begin{quote}
-``Use PASS to pass a test.''
-\end{quote}
 
 \section*{Abstrakt}
 Projekt PASS sa zameriava na problém digitálneho vyrušovania pozornosti študentov počas učenia. Mobilné telefóny sú častým distraktorom nielen kvôli notifikáciám, ale aj vďaka spontánnemu otváraniu aplikácií.
@@ -86,23 +72,23 @@ Projekt bude zahŕňať analýzu existujúcich riešení a súčasnej situácie 
 
 Navrhnutá aplikácia bude mať jednoduché používateľské rozhranie, s dvomi základnými maskami: Profil a Štúdium. Funkcia Štúdium aktivuje režim zberu dát a zapne reštrikcie podľa nastavení v sekcii Profil. Aplikácia zozbiera informácie o využívaní iných aplikácií, notifikáciách a reakciách používateľa. Po ukončení režimu Štúdium aplikácia uloží nazbierané údaje, spracuje ich a vyhodnotené informácie vráti do sekcie Profil, kde ich používateľ môže sledovať a rozhodovať o nasledujúcich opatreniach. Medzi ďalšie funkcionality budú patriť aj dlhodobé výsledky formou grafov, kalendár štúdia, body za nepretržitú sériu študijných relácií a časovače.
 
-Výsledkom bude koncept mobilnej aplikácie na systematickú podporu sústredenia počas štúdia, pričom rozhodnutia o konkrétnych krokoch a obmedzeniach aplikácií a notifikácií ostane vždy konečným rozhodnutím používateľa.
+Výsledkom bude koncept mobilnej aplikácie na systematickú podporu sústredenia počas štúdia, pričom rozhodnutia o konkrétnych krokoch a obmedzeniach aplikácií a notifikácií ostávajú vždy konečným rozhodnutím používateľa.
 
 \section{Úvod}
 
 Častá kontrola mobilného telefónu, ako aj jeho dlhodobé používanie zvyšujú mentálne úsilie, čím narušujú proces učenia~\cite{Liao2026}. Dôsledkom neregulovaného správania na základe prichádzajúcich upozornení sú dokázané zhoršené akademické výsledky študentov~\cite[str.~18:20]{Kim2021}. Negatívny vzťah medzi používaním smartfónu a učením potvrdzujú aj metaanalýzy~\cite{Sunday2021, Hsieh2025}. Podľa jednej z nich je tento vzťah najvýraznejší pri multitaskingu so smartfónom počas výučby~\cite[str.~1]{Hsieh2025}.
 
-Motívom našej práce bol aj ďalší zaujímavý výskum, ktorý ukázal, že používanie smartfónu počas  vyučovacej hodiny, kde bol výskum realizovaný, nie je jednorazové správanie, ale proces, ktorý ovplyvňujú vonkajšie podnety aj vnútorný stav študenta. Častejšie používanie telefónu spôsobovali vonkajšie podnety, ako sú notifikácie, a tiež osobná pozornosť voči telefónu. Dlhšie používanie sa však objavilo aj bez vonkajších podnetov, a to vplyvom osobných návykov a pozornosti voči telefónu. Preto plošné odstránenie notifikácií samo o sebe nemusí vyrušovanie znížiť, ako sa všeobecne predpokladá. Na učenie mala väčší vplyv priemerná dĺžka jedného použitia telefónu než jeho frekvencia, takže je vhodné sledovať ich oddelene~\cite{Liao2026}.
+Našu prácu motivoval aj ďalší výskum, ktorý ukázal, že používanie smartfónu počas  vyučovacej hodiny, kde bol výskum realizovaný, nie je jednorazové správanie, ale proces, ktorý ovplyvňujú vonkajšie podnety aj vnútorný stav študenta. Častejšie používanie telefónu spôsobovali vonkajšie podnety, ako sú notifikácie, a tiež osobná pozornosť voči telefónu. Dlhšie používanie sa však objavilo aj bez vonkajších podnetov, a to vplyvom osobných návykov a pozornosti voči telefónu. Preto plošné odstránenie notifikácií samo o sebe nemusí vyrušovanie znížiť, ako sa všeobecne predpokladá. Na učenie mala väčší vplyv priemerná dĺžka jedného použitia telefónu než jeho frekvencia, takže je vhodné sledovať ich oddelene~\cite{Liao2026}.
 
-Priestor pre implementáciu nášho riešenia sa teda otvára, pretože problém, ktorý sa doteraz mohol zdať vyriešený stíšením upozornení naberá po dôsledných výskumoch nový rozmer. Aj autori iného výskumu, citovaného v našej práci potvrdzujú, že ich výsledky ponúkajú nové poznatky pre návrh inteligentných systémov riadenia rozptýlenia v kontexte učenia~\cite[str.~18:20]{Kim2021}.
+Priestor pre implementáciu nášho riešenia sa teda otvára, pretože problém, ktorý sa doteraz mohol zdať vyriešený stíšením upozornení naberá po dôsledných výskumoch nový rozmer. Aj autori iného výskumu, citovaného v našej práci, potvrdzujú, že ich výsledky ponúkajú nové poznatky pre návrh inteligentných systémov riadenia rozptýlenia v kontexte učenia~\cite[str.~18:20]{Kim2021}.
 
 Cieľom projektu PASS je navrhnúť mobilnú aplikáciu, ktorá bude monitorovať nielen prijaté notifikácie, ale predovšetkým reakcie používateľa a jeho následné digitálne správanie počas učenia. Na základe získaných údajov aplikácia identifikuje individuálne vzorce správania a navrhne personalizované opatrenia na obmedzenie digitálneho vyrušovania. O ich zavedení do nastavení zariadenia a aplikácií bude rozhodovať samotný používateľ. Cieľom projektu teda nie je iba blokovanie notifikácií počas učenia, ale predovšetkým personalizácia digitálneho prostredia podľa potrieb a návykov konkrétneho študenta.
 
 \section{Súvisiace práce}
 
-Digitálne zariadenia predstavujú počas učenia významný zdroj rozptýlenia, a tak môžu negatívne ovplyvňovať aj samotné výsledky učenia~\cite{May2018, Martin2025}. Napríklad výskum Kima a kol. (2021) ukázal, že spôsob, akým študenti reagovali na notifikácie mal priamy vplyv na ich študijné výsledky. Študenti, ktorí dokázali ignorovať upozornenia mali výsledky lepšie. Reakcie nasledované dlhšími reláciami používania sa ukázali ako škodlivé. Napriek tomu, že autori výskumu súhlasia s faktom, že smartfóny môžu byť užitočným nástrojom na štúdium však zároveň upozorňujú, že notifikácie môžu byť spúšťačom ich nadmerného používania~\cite[str.~18:20]{Kim2021}.
+Digitálne zariadenia predstavujú počas učenia významný zdroj rozptýlenia, a tak môžu negatívne ovplyvňovať aj samotné výsledky učenia~\cite{May2018, Martin2025}. Napríklad výskum Kima a kol.~\cite{Kim2021} ukázal, že spôsob, akým študenti reagovali na notifikácie mal priamy vplyv na ich študijné výsledky. Študenti, ktorí dokázali ignorovať upozornenia mali výsledky lepšie. Reakcie nasledované dlhšími reláciami používania sa ukázali ako škodlivé. Autori výskumu súhlasia s tým, že smartfóny môžu byť užitočným nástrojom na štúdium, zároveň však upozorňujú, že notifikácie môžu byť spúšťačom ich nadmerného používania~\cite[str.~18:20]{Kim2021}.
 
-Výskum, ktorý uskutočnili Talypova a kol. (2025), sa zameral na to, ako sa ľudia pri práci rozptyľujú pri používaní viacerých zariadení. Autori zistili, že schopnosť udržať pozornosť pri jednej úlohe sa neustále skracuje. Dôležité pritom je, akým smerom prebieha prechod medzi činnosťami: prepnutie na aktivitu, ktorá podporuje prácu, sa líši od prepnutia na rušivú aktivitu. Na sústredenie vplývajú aj osobnostné črty, najmä svedomitosť, naliehavosť pri negatívnych emóciách a prívetivosť. Koncentráciu ďalej zhoršuje denná doba, stres a únava. Autori preto odporúčajú vytvárať systémy, ktoré rozpoznajú možné vyrušenie vopred, dokážu odložiť notifikácie a pritom ponechajú používateľovi kontrolu nad vlastným správaním~\cite{Talypova2025}.
+Výskum, ktorý uskutočnili Talypova a kol.~\cite{Talypova2025}, sa zameral na to, ako sa ľudia pri práci rozptyľujú pri používaní viacerých zariadení. Autori zistili, že schopnosť udržať pozornosť pri jednej úlohe sa neustále skracuje. Dôležité pritom je, akým smerom prebieha prechod medzi činnosťami: prepnutie na aktivitu, ktorá podporuje prácu, sa líši od prepnutia na rušivú aktivitu. Na sústredenie vplývajú aj osobnostné črty, najmä svedomitosť, naliehavosť pri negatívnych emóciách a prívetivosť. Koncentráciu ďalej zhoršuje denná doba, stres a únava. Autori preto odporúčajú vytvárať systémy, ktoré rozpoznajú možné vyrušenie vopred, dokážu odložiť notifikácie a pritom ponechajú používateľovi kontrolu nad vlastným správaním~\cite{Talypova2025}.
 
 Prehľadová štúdia~\cite[str.~1]{May2018} uvádza, že súbežné používanie viacerých médií narúša pozornosť a pracovnú pamäť a že študenti nedokážu presne odhadnúť, do akej miery im takéto správanie pri učení škodí. Metaanalýzy potvrdzujú malý, no štatisticky významný negatívny vzťah medzi používaním smartfónu a učením~\cite[str.~1]{Sunday2021}, pričom najškodlivejším správaním je multitasking počas výučby~\cite[str.~1]{Hsieh2025}. V experimente s 93~študentmi dosiahli tí, ktorým hra počas videoprednášky posielala notifikácie, horšie výsledky v teste ako kontrolná skupina, ich subjektívny odhad vlastného výkonu sa však nelíšil~\cite[str.~1]{Graben2022b}. Pri čítaní textu sa tento efekt nepreukázal~\cite[str.~3965]{Graben2022a}.
 
@@ -110,7 +96,7 @@ Randomizované štúdie zároveň ukazujú, že zníženie rozptýlenia sa nemus
 
 \section{Existujúce riešenia a originalita projektu}
 
-Pri monitorovaní skúmanej oblasti sme sa okrem samotného problému zamerali aj na analýzu existujúcich riešení zameraných na sústredenie. Napríklad Grover a kol. (2020) vo svojom výskume navrhli a vyhodnotili inteligentných agentov na podporu produktivity a sústredenia v pracovnom prostredí. Ich riešenie okrem plánovania úloh zahŕňalo aj monitorovanie vyrušení. Výsledky používateľskej štúdie poukázali na potenciál takýchto nástrojov pri podpore produktivity, pričom účastníci zároveň zdôraznili potrebu personalizovanejšieho plánovania a inteligentnejšieho monitorovania rozptýlení~\cite{Grover2020}. Napriek podobnému zameraniu sa však nástroj orientuje na podporu produktivity pracovníkov pri plnení úloh a nie na sústredenie študentov počas učenia. Efektivita prototypov bola založená najmä na upozorneniach na pracovnej ploche, ktoré pomáhali pracovníkom organizovať si pracovný deň, pričom ich prínos bol skúmaný v kancelárskom prostredí~\cite{Grover2020}. My sa naopak nezameriavame na organizáciu pracovného rozvrhu, ale na monitorovanie digitálneho správania študentov počas učenia a prestávok. Naším cieľom je identifikovať konkrétne zdroje vyrušovania, ako sú notifikácie či spontánne otváranie aplikácií, a na základe získaných údajov poskytovať personalizované odporúčania.
+Pri monitorovaní skúmanej oblasti sme sa okrem samotného problému zamerali aj na analýzu existujúcich riešení zameraných na sústredenie. Napríklad Grover a kol.~\cite{Grover2020} vo svojom výskume navrhli a vyhodnotili inteligentných agentov na podporu produktivity a sústredenia v pracovnom prostredí. Ich riešenie okrem plánovania úloh zahŕňalo aj monitorovanie vyrušení. Výsledky používateľskej štúdie poukázali na potenciál takýchto nástrojov pri podpore produktivity, pričom účastníci zároveň zdôraznili potrebu personalizovanejšieho plánovania a inteligentnejšieho monitorovania rozptýlení~\cite{Grover2020}. Napriek podobnému zameraniu sa však nástroj orientuje na podporu produktivity pracovníkov pri plnení úloh a nie na sústredenie študentov počas učenia. Efektivita prototypov bola založená najmä na upozorneniach na pracovnej ploche, ktoré pomáhali pracovníkom organizovať si pracovný deň, pričom ich prínos bol skúmaný v kancelárskom prostredí~\cite{Grover2020}. My sa naopak nezameriavame na organizáciu pracovného rozvrhu, ale na monitorovanie digitálneho správania študentov počas učenia a prestávok. Naším cieľom je identifikovať konkrétne zdroje vyrušovania, ako sú notifikácie či spontánne otváranie aplikácií, a na základe získaných údajov poskytovať personalizované odporúčania.
 
 Vo vzdelávaní sa stratégie prevencie digitálneho rozptýlenia týkajú najmä prostredia triedy, napríklad zákazu zariadení vo výučbe či stíšenia upozornení, a použitie nástrojov digitálnej sebakontroly sa objavilo iba v jednej z 26~analyzovaných štúdií~\cite[str.~3441]{Martin2025}.
 
@@ -141,19 +127,20 @@ Sledovanie správania počas prestávok & -- & -- & -- & -- & áno \\ \hline
 
 Projekt PASS budeme realizovať formou mobilnej aplikácie, ktorá bude určená pre zariadenia s operačnými systémami Android a iOS. Jej hlavnou úlohou bude monitorovať digitálne správanie používateľa počas učenia a prestávok, vyhodnocovať získané údaje a na ich základe navrhovať individuálne opatrenia na zlepšenie sústredenia.
 
-Aplikácia bude pozostávať z dvoch hlavných častí – Profil a Štúdium. V časti Štúdium používateľ spustí študijnú reláciu, počas ktorej bude prepínať medzi dvomi režimami: Štúdium a Prestávka. Počas oboch režimov bude aplikácia zaznamenávať používanie mobilného zariadenia, prijaté upozornenia a reakcie používateľa na ne. Dôležité je, že zhromažďovanie údajov sa nebude obmedzovať iba na čas učenia. Aplikácia bude sledovať aj priebeh prestávok, pretože ich účelom je regenerácia pozornosti a fyzický či psychický oddych, nie pokračovanie v digitálnej aktivite. Po ukončení študijnej relácie sa získané údaje spracujú a uložia do časti Profil. Používateľ tu bude môcť sledovať svoje digitálne návyky prostredníctvom grafov, štatistík a dlhodobých prehľadov. Na základe týchto informácií aplikácia identifikuje najčastejšie zdroje vyrušovania a navrhne používateľovi vhodné opatrenia. Ich zavedenie bude závisieť od jeho vlastného rozhodnutia.
+Aplikácia bude pozostávať z dvoch hlavných častí – Profil a Štúdium. V časti Štúdium používateľ spustí študijnú reláciu, počas ktorej bude prepínať medzi dvomi režimami: Štúdium a Prestávka. Počas oboch režimov bude aplikácia zaznamenávať používanie mobilného zariadenia, prijaté upozornenia a reakcie používateľa na ne. Dôležité je, že zhromažďovanie údajov sa nebude obmedzovať iba na čas učenia. Aplikácia bude sledovať aj priebeh prestávok, pretože ich účelom je regenerácia pozornosti a fyzický či psychický oddych, nie pokračovanie v digitálnej aktivite. Po ukončení študijnej relácie sa získané údaje spracujú a uložia do časti Profil. Používateľ tu bude môcť sledovať svoje digitálne návyky prostredníctvom grafov, štatistík a dlhodobých prehľadov. Na základe týchto informácií aplikácia identifikuje najčastejšie zdroje vyrušovania a navrhne používateľovi vhodné opatrenia. Ich zavedenie bude závisieť od jeho vlastného rozhodnutia. Schému fungovania znázorňuje obrázok~\ref{fig:schema}.
 
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=0.7\textwidth]{diagramPNG.png}
 	\caption{Schéma fungovania aplikácie PASS}
+	\label{fig:schema}
 \end{figure}
 
 \section{Zber a analýza údajov}
 
 Základom fungovania PASS bude zhromažďovanie údajov o digitálnom správaní používateľa, a to počas režimov Štúdium aj Prestávka. Aplikácia sa nebude zameriavať iba na samotný čas strávený v jednotlivých aplikáciách, ale predovšetkým na okolnosti ich používania a reakcie používateľa na digitálne podnety. Objektívny zber údajov priamo v zariadení je vhodnejší ako dotazníky, ktorých výsledky môže skresľovať nepresné spomínanie respondentov~\cite[str.~1]{Hsieh2025}.
 
-Medzi sledované údaje budú patriť prijaté upozornenia, ich počet a aplikácie, z ktorých pochádzajú. Rovnako aj reakcie na upozornenia, čas, ktorý uplynul od ich prijatia po reakciu, správanie po reakcii na upozornenie.
+Medzi sledované údaje budú patriť prijaté upozornenia, ich počet a aplikácie, z ktorých pochádzajú. Sledovať budeme aj reakcie na upozornenia, čas, ktorý uplynul od ich prijatia po reakciu, a správanie po reakcii na upozornenie.
 
 Keďže používanie digitálnych distraktorov sa nevyskytuje len vďaka notifikáciam~\cite{Liao2026, Talypova2025}, sledovať budeme aj samostatné otváranie aplikácií. Sú to prípady, keď používateľ otvorí inú aplikáciu bez toho, aby ho k tomu podnietilo prichádzajúce upozornenie.
 
@@ -177,7 +164,7 @@ Dlhodobým cieľom je, aby používateľ postupne získal lepší prehľad o vla
 
 \section{Implementácia a experiment}
 
-Realizácia projektu je rozvrhnutá do piatich etáp v celkovom trvaní približne štyroch mesiacov (tabuľka~\ref{tab:harmonogram}). Testovanie sa uskutoční v dvoch vlnách na vzorke 30~dobrovoľníkov z prvého ročníka bakalárskeho štúdia. Prvá vlna je zameraná na funkčnosť a použiteľnosť prototypu, druhá na jeho vplyv na sústredenie a študijné výsledky. Pred začiatkom testovania sa so súhlasom účastníkov zaznamenajú ich doterajšie študijné výsledky. Všetky zozbierané údaje budú anonymizované.
+Realizácia projektu je rozvrhnutá do piatich etáp v celkovom trvaní približne troch mesiacov (tabuľka~\ref{tab:harmonogram}). Testovanie sa uskutoční v dvoch vlnách na vzorke 30~dobrovoľníkov z prvého ročníka bakalárskeho štúdia. Prvá vlna je zameraná na funkčnosť a použiteľnosť prototypu, druhá na jeho vplyv na sústredenie a študijné výsledky. Pred začiatkom testovania sa so súhlasom účastníkov zaznamenajú ich doterajšie študijné výsledky. Všetky zozbierané údaje budú anonymizované.
 
 \begin{table}[H]
 \centering
@@ -186,20 +173,19 @@ Realizácia projektu je rozvrhnutá do piatich etáp v celkovom trvaní približ
 \label{tab:harmonogram}
 \begin{tabularx}{\linewidth}{|l|l|X|}
 \hline
-\multicolumn{1}{|e|}{VV-D} & \multicolumn{2}{|f|}{Harmonogram projektu} \\ \hline
 \multicolumn{1}{|e|}{Začiatok etapy} & \multicolumn{1}{|e|}{Koniec etapy} & \multicolumn{1}{|e|}{Názov etapy}\\ \hline
 1.1.2027  & 31.1.2027 & Vývoj prototypu aplikácie \\ \hline
 1.2.2027 & 14.2.2027 & 1. vlna testovania prototypu \\ \hline
-14.2.2027 & 14.3.2027 & Zlepšenie prototypu \\ \hline
+15.2.2027 & 14.3.2027 & Zlepšenie prototypu \\ \hline
 15.3.2027 & 28.3.2027 & 2. vlna testovania prototypu \\ \hline
-28.3.2027 & 4.4.2027 & Záverečné vylepšenia a zhotovenie výsledkov testovania \\ \hline
+29.3.2027 & 4.4.2027 & Záverečné vylepšenia a zhotovenie výsledkov testovania \\ \hline
 
 \end{tabularx}
 \end{adjustwidth}
 \end{table}
 
 
-\section{Výsledky}
+\section{Plán vyhodnotenia}
 
 Úspešnosť projektu sa bude posudzovať na základe troch zdrojov údajov: záznamov aplikácie, dotazníka vyplneného po každej vlne testovania a výsledkov účastníkov v testoch. Údaje zbierané priamo aplikáciou umožňujú objektívne meranie správania, ktoré nie je ovplyvnené nepresným spomínaním respondentov~\cite[str.~1]{Hsieh2025}. Dotazník je napriek tomu potrebný, pretože zachytáva subjektívne vnímanie sústredenia a použiteľnosti aplikácie. Porovnanie oboch typov údajov je dôležité aj preto, že študenti svoj výkon pri vyrušovaní odhadujú nepresne~\cite{May2018, Graben2022b}.
 

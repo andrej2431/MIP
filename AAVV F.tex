@@ -46,104 +46,166 @@ Zodpovedný riešiteľ & Martina Bublincová  \\ \hline
 
 \section{Excelentnosť}
 
+\subsection*{Zámer a spôsob riešenia}
+Zámerom projektu PASS je znížiť digitálne vyrušovanie študentov počas učenia.\\
+ Telefón ruší nielen cez notifikácie, ale aj cez návykové, spontánne otváranie aplikácií, a tieto dva zdroje bežné nástroje nerozlišujú. \\
+Riešením je mobilná aplikácia (Android, iOS) s dvomi časťami: \\
+\textbf{Štúdium} zbiera údaje o používaní aplikácií, notifikáciách a reakciách študenta počas štúdia aj prestávok \\
+\textbf{Profil} ich vyhodnotí v grafoch a navrhne individuálne opatrenia, o ktorých zavedení rozhoduje vždy používateľ. \\
+Aplikačná úroveň zodpovedá TRL~6: výsledkom je funkčný prototyp overený pri reálnom štúdiu aspoň 30 študentov, zdrojový kód v otvorenom repozitári, anonymizovaná sada údajov a záverečná správa.
+
+\subsection*{Aktuálnosť a originalita}
+Problém je aktuálny, lebo smartfón negatívne ovplyvňuje učenie a plošné stíšenie notifikácií samo nestačí (zdroje sú v prehľadovom článku, ktorý je súčasťou projektu). Originalita spočíva v troch prvkoch:
 \begin{itemize}
-\item Charakterizujte projektový zámer, navrhovaný spôsob riešenia a aplikačnú úroveň
-očakávaných výsledkov
-\item Definujte aktuálnosť cieľov projektu pre danú aplikačnú oblasť vedy a techniky
-a vysvetlite v čom spočíva originalita myšlienky projektu a originalita jeho riešenia
-\item Charakterizujte stav poznania, vedecké základy a predchádzajúce výsledky,
-ktoré sú základom pre realizáciu projektu
-\item Definujte ciele projektu a reálnosť ich dosiahnutia
-\item Opíšte navrhovanú metodológiu riešenia projektu, opodstatnenosť jej výberu vo vzťahu
-k splneniu deklarovaných cieľov
-\item Charakterizujte maximálne 5 najdôležitejších výstupov aplikačného výskumu
-zodpovedného riešiteľa za posledných 5 rokov; uveďte ich dôležitosť na národnej
-a medzinárodnej úrovni
-\item Charakterizujte maximálne 3 najdôležitejšie projekty realizované zodpovedným
-riešiteľom/-kou za posledných 5 rokov v štruktúre informácií: názov projektu, grantová
-schéma, roky riešenia, rozpočet projektu, pozícia zodpovedného riešiteľa v projekte
-(hlavný riešiteľ / riešiteľ), objasnite význam výstupov projektu v národnom
-aj medzinárodnom kontexte
-\item Charakterizujte úroveň kvality zodpovedného riešiteľa v aplikačnej oblasti výskumu,
-jeho expertízu a víziu pre budovanie výskumného tímu, ďalší rozvoj výskumu a kariérny
-rast
-\item Opíšte kompetentnosť zúčastnených riešiteľských a realizačných organizácií
-na riešenie predkladaného projektu
-\item Opíšte expertízu jednotlivých riešiteľov na riešenie predkladaného projektu
-(netýka sa zodpovedného riešiteľa)
-\item Definujte mieru zapojenia mladých pracovníkov výskumu a vývoja do 35 rokov vrátane
-študentov doktorandského štúdia do riešenia projektu
+\item rozlíšenie vyrušenia notifikáciou od spontánneho otvorenia aplikácie vrátane reakcie a správania po nej,
+\item sledovanie prestávok a vyhodnotenie, či študent skutočne oddychuje,
+\item štatistiky slúžia ako podklad pre opatrenia, ktoré si používateľ sám zvolí.
 \end{itemize}
- 
-Zámerom projektu je pomôcť s pozornosťou pri učení študentov.\\
-Navrhovaný spôsob riešenia je pomocou mobilnej aplikácie, určenej na zber, \\
-spracovanie a vizualizáciu údajov o rušení pozornosti počas štúdia a následnú pomoc s limitáciu rušiacich aplikácií.\\
-Očakávame, že aplikácia pomôže zvýšiť pozornosť pri štúdiu.  \\
+Existujúce nástroje (PomodoLock, Goalkeeper, TimeAware) blokujú aplikácie alebo zobrazujú štatistiky, ale tieto tri prvky nespájajú, a vo vzdelávaní sa digitálna sebakontrola riešila zriedkavo.
 
-V dnešnej dobe majú študenti čím ďaľej tým väčšie problémy s pozornosťou, ako aj zmienené v našich zdrojoch.\\
-Tým, čím sa líšime od ostatných riešení je úplný zámer na štúdium a študentov.  \\
+\subsection*{Ciele a ich reálnosť}
+\textbf{Hlavný cieľ:} navrhnúť, vyvinúť a v praxi overiť prototyp aplikácie PASS. Ciele sú merateľné (tabuľka~\ref{tab:f-ciele}). \\
+\textbf{Kritérium úspechu:} prototyp splní funkčnosť a použiteľnosť v 1. vlne a v 2. vlne sa dosiahnu aspoň tri zo štyroch cieľov o správaní (vyrušenia, notifikácie, dĺžka použitia, prestávky).
 
-Čerpáme zdroje z viacerých publikácií, ktoré poukazujú na vplyv mobilných notifikácií/dištraktorov na pozornosť študentov.  \\
+\begin{table}[H]
+\centering
+\small
+\caption{Merateľné ciele projektu}
+\label{tab:f-ciele}
+\begin{tabularx}{\linewidth}{|X|l|l|}
+\hline
+\multicolumn{1}{|e|}{Ukazovateľ} & \multicolumn{1}{e|}{Zdroj údajov} & \multicolumn{1}{e|}{Cieľ} \\ \hline
+Bezchybne zaznamenané študijné relácie & aplikácia & aspoň 95\,\% \\ \hline
+Hodnotenie použiteľnosti (škála 1 -- 5) & dotazník & priemer aspoň 4 \\ \hline
+Počet vyrušení za hodinu štúdia & aplikácia & pokles aspoň o 20\,\% \\ \hline
+Podiel otvorených notifikácií počas štúdia & aplikácia & pokles aspoň o 20\,\% \\ \hline
+Priemerná dĺžka jedného použitia telefónu & aplikácia & pokles aspoň o 15\,\% \\ \hline
+Podiel prestávok bez telefónu & aplikácia & nárast aspoň o 15\,\% \\ \hline
+Účastníci, ktorí prijali aspoň jedno odporúčanie & aplikácia & aspoň 70\,\% \\ \hline
+Subjektívne hodnotenie sústredenia (1 -- 5) & dotazník & zlepšenie oproti začiatku \\ \hline
+\end{tabularx}
+\end{table}
 
-Náš cieľ projektu je mať pozitívny vplyv na pozornosť študentov počas štúdia.\\
-Existujú, iné aplikácie ktoré úspešne riešia viacej generálnu problematiku blokovaní aplikácií,
-a teda naše riešenie zamerané na študentov by malo mať ešte lepší efekt vďaka špecializácii. \\
+\textbf{Reálnosť:} projekt trvá od 1. 1. do 2. 5. 2027, má päť etáp a 480 hodín práce štyroch riešiteľov. 
+Prvá etapa (1. 1.--21. 2. 2027) zahŕňa vývoj prototypu, server a prípravu testovania. 
+Je predĺžená približne o mesiac, ktorý slúži ako časová rezerva a vývoj sa v ňom neplánuje, takže nemá vplyv na rozpočet. 
+Testovanie prebieha počas výučby letného semestra. Údaje potrebné na meranie sú na Androide dostupné cez systémové rozhrania. 
+Na iOS je prístup obmedzený, preto sa overuje v 1. etape. 
+V najhoršom prípade sa prototyp zúži na Android. Cieľové hodnoty sú návrhom riešiteľov a po 1. vlne sa môžu spresniť.
+\subsection*{Metodológia}
+Testovanie prebieha v dvoch vlnách na aspoň 30 dobrovoľníkoch z prvého ročníka bakalárskeho štúdia. V \textbf{1. vlne} (22. 2.--7. 3. 2027) sa overuje funkčnosť a použiteľnosť a aplikácia zbiera údaje bez odporúčaní, čím vzniká východisková hodnota. V \textbf{2. vlne} (5.--18. 4. 2027) sa overuje vplyv na správanie porovnaním prvého a posledného týždňa u toho istého účastníka. Študijné výsledky sa porovnajú s kontrolnou skupinou rovnakého ročníka, orientačne, pre malú vzorku a krátke trvanie. Zdrojmi údajov sú záznamy aplikácie (objektívne správanie), dotazník po každej vlne a študijné výsledky. Účastníci dávajú informovaný súhlas, údaje sa anonymizujú a neukladá sa obsah notifikácií. Metodika je opodstatnená: objektívny zber je spoľahlivejší než dotazník, kontrolná skupina je nutná pre malé vzorky v doterajších štúdiách a každý cieľ z tabuľky má zdroj údajov aj vlnu, v ktorej sa vyhodnotí.
 
-Riešitelia sú študenti Slovenskej Technickej Univerzity na Fakulte Informatiky a Informačných Technológií.\\
+\subsection*{Výstupy, riešiteľ a tím}
+Zodpovedná riešiteľka Martina Bublincová je študentka FIIT STU a nemá predchádzajúce grantové projekty ani chránené aplikačné výstupy. Tím preto stavia na publikovaných poznatkoch a na štúdiu informatiky a softvérového inžinierstva. Zodpovedná riešiteľka koordinuje tím a plán projektu. Vízia po skončení projektu je ďalší vývoj aplikácie (adaptívne riadenie notifikácií), rozsiahlejšie testovanie a využitie údajov na záverečné práce a publikácie.
+
+\subsection*{Mladí pracovníci a organizácia}
+Všetci štyria riešitelia sú študenti, teda mladí pracovníci do 35 rokov, a vykonávajú 100\,\% hodín projektu. Získajú skúsenosť s celým cyklom od návrhu cez vývoj a experiment po vyhodnotenie a zverejnenie, ktorú môžu využiť vo svojich záverečných prácach. Žiadateľom je Slovenská technická univerzita v Bratislave, Fakulta informatiky a informačných technológií, ktorá poskytuje technické zázemie a prístup k dobrovoľníkom z prvého ročníka na testovanie.
 
 \section{Dopad}
-\begin{itemize}
-\item Opíšte prínosy projektu na rozvoj poznania, aplikovaného výskumu a inovácií
-(nové produkty alebo postupy, zdokonalené produkty alebo postupy, nové úžitkové
-materiály, nové technológie, nové služby, spoločenské inovácie, a pod.)
-\item Opíšte spôsob a mieru využiteľnosti deklarovaných výsledkov riešenia projektu
-pre žiadateľa/užívateľa v SR a v zahraničí
-\item Definujte mieru ekonomického prínosu (zvýšenie podielu pridanej hodnoty, úspora
-zdrojov, dopad na zamestnanosť, využitie domácich surovín, skvalitnenie ľudských
-zdrojov, zlepšenie kvality života a/alebo zdravia, ochrana životného prostredia)
-\item Definujte opatrenia na maximalizáciu výsledkov a dopadu ako aj plánovanú
-komunikáciu projektových výstupov
 
+\subsection*{Prínos pre poznanie, aplikovaný výskum a inovácie}
+Projekt prináša novú službu (aplikáciu PASS) a nový postup merania digitálneho rozptýlenia u študentov. Postup rozlišuje vyrušenie vyvolané notifikáciou od spontánneho otvorenia aplikácie a sleduje aj prestávky, čo existujúce nástroje nerobia. Pre výskum vznikne anonymizovaný súbor objektívnych údajov o študijných návykoch z dvoch vĺn testovania a kontrolnej skupiny, ktorý sa dá znovu použiť a rozšíriť. Inovácia nie je prelomová, ale je konkrétna a overiteľná: spája v jednej aplikácii funkcie, ktoré boli doteraz rozdelené medzi viacero nástrojov.
+
+\subsection*{Využiteľnosť výsledkov v SR a v zahraničí}
+Žiadateľ (FIIT STU) získa prototyp, kód a údaje, na ktorých môže ďalej stavať výskum, záverečné práce aj vývoj aplikácie. Priamymi používateľmi sú vysokoškolskí študenti. Problém rozptýlenia telefónom nie je viazaný na jazyk ani krajinu, preto je riešenie využiteľné aj v zahraničí. Zdrojový kód je otvorený, aplikáciu je možné lokalizovať a metodiku testovania môžu zopakovať iné školy. Výsledky sú využiteľné aj pre vzdelávacie inštitúcie, ktoré sa dnes zameriavajú najmä na prostredie triedy a samostatné učenie mimo výučby nepokrývajú.
+
+\subsection*{Ekonomický a spoločenský prínos}
+Priamy ekonomický prínos je v tomto projekte obmedzený (projekt nevytvára nové pracovné miesta). Prínos je predovšetkým spoločenský:
+\begin{itemize}
+\item \textbf{Kvalita ľudských zdrojov:} lepšie sústredenie pri štúdiu zlepšuje znalosti a kvalitu budúcej pracovnej sily.
+\item \textbf{Merateľný účinok:} cieľom je znížiť počet vyrušení za hodinu štúdia aspoň o 20\,\% (napríklad z 10 vyrušení zostane 8) a skrátiť priemernú dĺžku jedného použitia telefónu aspoň o 15\,\%. Overí sa na 30 študentoch oproti kontrolnej skupine s ďalšími 30.
+\item \textbf{Kvalita života:} študent získa objektívny prehľad o svojich návykoch a kontrolu nad nimi, a nie obmedzenia nanútené zvonka. Návyk chrániť si čas na sústredenie presahuje aj do pracovného prostredia.
+\item \textbf{Efektívnosť investície:} projekt s celkovými nákladmi 8\,337,60\,€ vytvorí znovupoužiteľný prototyp, otvorený kód a dátovú sadu.
 \end{itemize}
 
-Daný projekt by mal pomôcť spresniť negatívny dopad rušiacich aplikácií na štúdium a mitigáciu tohto dopadu.\\
-Užívateľ si stiahne aplikáciu a pomocou danej aplikácie môže reálne ovplyvniť kvalitu štúdia. \\
-Zlepší to znalosti a kvalitu budúcej pracovnej sily.\\
-Budeme aktívne testovať vplyv aplikácie počas všetkých etáp a na základe spätnej väzby upravovať aplikáciu aby mala najväčší dopad.  \\
-Anonymizované výsledky budeme zdieľať s akademickým svetom.  
+\subsection*{Opatrenia na maximalizáciu výsledkov a komunikáciu}
+Výsledky sa šíria bezplatnými kanálmi, preto sú náklady na popularizáciu 0\,€. Plán šírenia uvádza tabuľka~\ref{tab:f-sirenie}.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Plán šírenia výsledkov}
+\label{tab:f-sirenie}
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{3.6cm}|}
+\hline
+\cellcolor{Gray}Výstup & \cellcolor{Gray}Kanál a cieľová skupina & \cellcolor{Gray}Termín \\ \hline
+Zdrojový kód & verejný repozitár (vývojári, iné školy) & priebežne, finálne 2. 5. 2027 \\ \hline
+Anonymizovaná sada údajov & verejný repozitár údajov (výskumníci) & po 5. etape \\ \hline
+Záverečná správa & kanály fakulty (akademická komunita, vedenie) & po 5. etape \\ \hline
+Aplikácia PASS & obchody Google Play a App Store (študenti) & po 5. etape \\ \hline
+Výsledky experimentu & prezentácia na študentskej alebo odbornej konferencii & po 5. etape \\ \hline
+\end{tabularx}
+\end{table}
+
+Účinok šírenia sa vyhodnotí podľa počtu zverejnených výstupov (kód, dáta, správa), aspoň jednej prezentácie výsledkov a počtu inštalácií aplikácie po skončení projektu. Pre dopad je dôležité aj to, že testovanie prebieha počas všetkých etáp a spätná väzba používateľov upravuje aplikáciu tak, aby mala čo najväčší účinok.
 
 \clearpage
 \section{Implementácia}
-\begin{itemize}
-\item Projektový plán a výstupy - definujte realizáciu projektu z hľadiska časového
-harmonogramu s ohľadom na stanovené ciele projektu, popíšte jednotlivé kroky
-pracovného plánu s jednotlivými míľnikmi, rozdeľte ich do pracovných balíkov
-a definujte a opíšte plánované výstupy z riešenia projektu
-\item Opíšte projektový manažment a procesy v rámci riadenia projektu
-\item Opíšte riziká implementácie projektu vo vzťahu k očakávaným výstupom a spôsob ich
-zmiernenia
-\item Vysvetlite adekvátnosť navrhnutého rozpočtu projektu v kontexte finančnej náročnosti
-dosiahnutia cieľov
-\item Opíšte existujúcu technickú a personálnu infraštruktúru pracoviska (pracovísk)
-podieľajúcich sa na implementácii projektu
 
-\end{itemize}
-Realizácia projektu začne s vytvorením prototypu aplikácie. \\
-Tento prototyp bude následne testovaný dva týždne aspoň 30 študentmi.  \\
-Zozbierané dáta a spätná väzba budú použité na zlepšenie prototypu počas mesiaca v etape 3.  \\
-V etape 4 prichádza druhá vlna testovania taktiež o dĺžke 2 týždne.  \\
-V poslednej etape príde na záverečné vylepšenia, vytvorenie finálneho produktu a zozbieranie anonymizovaných dát pre akademický svet.  \\
+\subsection*{Projektový plán a výstupy}
+Projekt trvá od 1. 1. do 2. 5. 2027 a má päť etáp (VV-D). Prvá etapa (1. 1.--21. 2. 2027) zahŕňa vývoj prototypu, server a prípravu testovania. Obsahuje aj rezervu približne troch týždňov, počas ktorej sa vývoj neplánuje. Testovanie sa uskutoční v dvoch vlnách počas výučby letného semestra (22. 2.--7. 3. a 5.--18. 4. 2027), mimo sviatkov a mimo skúškového obdobia. Práca je rozdelená do štyroch pracovných balíkov (tabuľka~\ref{tab:f-wp}), spolu 480 hodín.
 
-Časové plánovanie projektu bude riadené v Jire a všetky dôležité súbory budú na tímovom repozitári na Githube.  \\
-Každý kritický bod projektu bude predchádzaný tímovým stretnutím.  \\
-Hlavné riziká implementácie sú ignorovanie všetkých návrhov našej aplikácie počas štúdia a strach zo zneužitia osobných dát.  \\
-Mitigácia dopadu ignorovania návrhov počas testovania bude pomocou finančnej odmeny a výsledky testovania sa použijú aj na zamedzenie tohto rizika.  \\
-Strach zo zneužitia osobných dát bude zmiernený tým, že spravíme repozitár verejným a všetky dáta posielané na server budú anonymizované.  \\
+\begin{table}[H]
+\centering
+\small
+\caption{Pracovné balíky}
+\label{tab:f-wp}
+\begin{tabularx}{\linewidth}{|l|X|l|l|X|}
+\hline
+\multicolumn{1}{|e|}{WP} & \multicolumn{1}{e|}{Obsah} & \multicolumn{1}{e|}{Etapy} & \multicolumn{1}{e|}{Hodiny} & \multicolumn{1}{e|}{Výstup} \\ \hline
+WP1 & Vývoj a zlepšovanie aplikácie (zber údajov, vyhodnotenie, rozhranie) & 1, 3 & 280 & prototyp a jeho vylepšená verzia \\ \hline
+WP2 & Server a údaje (ukladanie, anonymizácia) & 1 & 40 & funkčný server a anonymizácia \\ \hline
+WP3 & Príprava a vykonanie testovania (nábor, súhlasy, dotazníky, 2 vlny) & 1, 2, 4 & 110 & údaje z dvoch vĺn testovania \\ \hline
+WP4 & Vyhodnotenie, záverečné vylepšenia, zverejnenie & 5 & 50 & finálna verzia, záverečná správa, kód a údaje \\ \hline
+\end{tabularx}
+\end{table}
 
-Daný rozpočet zahŕňa ceny testovania a vydania aplikácie do obchodov Google Play a App Store a server na Hetzneri.\\
-Inak budú financie potrebné len na samotný vývoj aplikácie a prípadne dokončíme bez platu finálnu verziu.  \\
+Míľniky projektu uvádza tabuľka~\ref{tab:f-mil}.
 
-Pracovať budeme na vlastných zariadeniach napr. laptopy, telefóny, počítače atď. \\
-Server na zbieranie dát budeme mať na Hetzneri.  \\
+\begin{table}[H]
+\centering
+\small
+\caption{Míľniky}
+\label{tab:f-mil}
+\begin{tabularx}{\linewidth}{|l|l|X|}
+\hline
+\multicolumn{1}{|e|}{Míľnik} & \multicolumn{1}{e|}{Termín} & \multicolumn{1}{e|}{Kritérium splnenia} \\ \hline
+M1 & 21. 2. 2027 & prototyp a server fungujú, účastníci sú nábor a súhlasy hotové \\ \hline
+M2 & 7. 3. 2027 & 1. vlna dokončená, zoznam chýb a pripomienok \\ \hline
+M3 & 4. 4. 2027 & vylepšený prototyp podľa spätnej väzby \\ \hline
+M4 & 18. 4. 2027 & 2. vlna dokončená, údaje zozbierané \\ \hline
+M5 & 2. 5. 2027 & finálna verzia, záverečná správa, zverejnený kód a údaje \\ \hline
+\end{tabularx}
+\end{table}
+
+\subsection*{Projektový manažment}
+Plán, úlohy a stav prác sa riadia v Jire (týždenné sprinty) a všetky súbory a zdrojový kód sú v tímovom repozitári na Githube. Zodpovedná riešiteľka koordinuje tím a rozhoduje o prioritách. Kontrolné mechanizmy: kontrola kódu pred zlúčením (pull request), definícia „hotovej" úlohy, týždenné stretnutie tímu a stretnutie pred každým míľnikom, ktoré overí splnenie jeho kritéria. Po každej etape vznikne krátka správa o stave a odchýlkach. Údaje z testovania sa ukladajú len anonymizované, na jednom serveri a prístup k nim majú len členovia tímu.
+
+\subsection*{Riziká a ich zmiernenie}
+
+\begin{table}[H]
+\centering
+\small
+\caption{Riziká implementácie}
+\label{tab:f-riziko}
+\begin{tabularx}{\linewidth}{|X|l|l|X|}
+\hline
+\multicolumn{1}{|e|}{Riziko} & \multicolumn{1}{e|}{Prav.} & \multicolumn{1}{e|}{Dopad} & \multicolumn{1}{e|}{Zmiernenie} \\ \hline
+Účastníci ignorujú odporúčania aplikácie & stredná & stredný & odmena za dokončenie oboch vĺn (nie za plnenie odporúčaní), aktivácia odporúčania jedným ťuknutím, sledovanie dôvodov odmietnutia \\ \hline
+Obavy z ochrany osobných údajov & stredná & vysoký & informovaný súhlas, anonymizácia pred odoslaním, neukladanie obsahu notifikácií, verejný zdrojový kód \\ \hline
+Obmedzenia platforiem a obchodov (najmä iOS) & vysoká & stredný & overenie v 1. etape, v najhoršom prípade prototyp len pre Android, skorá registrácia účtov \\ \hline
+Meškanie vývoja & stredná & vysoký & rezerva približne troch týždňov v 1. etape, prioritizácia funkcií (najprv zber a vyhodnotenie, potom kalendár, body, časovače) \\ \hline
+Nábor a odpad účastníkov & stredná & stredný & nábor pred 1. vlnou s rezervou nad 30, odmena za dokončenie \\ \hline
+Konflikt s výučbou a sviatkami & stredná & nízky & vývoj pred semestrom, vlny mimo Veľkej noci, plán odsúhlasený s akademickým kalendárom \\ \hline
+Malá vzorka a efekt novosti & vysoká & stredný & východisková hodnota, kontrolná skupina, študijné výsledky len orientačne \\ \hline
+Výpadok člena tímu & nízka & stredný & zastupiteľnosť v tíme, dokumentácia, kód v repozitári \\ \hline
+\end{tabularx}
+\end{table}
+
+\subsection*{Adekvátnosť rozpočtu}
+Požadované prostriedky sú 8\,337,60\,€. Najväčšiu časť tvoria mzdy 5\,760\,€ (480 h $\times$ 12\,€ za hodinu), ktoré zodpovedajú rozsahu vývoja a dvoch vĺn testovania. Po pracovných balíkoch sú priame náklady: WP1 3\,604\,€ (mzdy 3\,360\,€, testovacie zariadenie 120\,€, účty v obchodoch 124\,€), WP2 524\,€ (mzdy 480\,€, server a doména 44\,€), WP3 2\,220\,€ (mzdy 1\,320\,€, odmeny 900\,€ pre 30 účastníkov a 30 členov kontrolnej skupiny) a WP4 600\,€. Spolu 6\,948\,€ priamych a 1\,389,60\,€ nepriamych nákladov (20\,\%). Každá položka je prepojená na výstup alebo cieľ projektu a rozpis je vo VV-C. Rezerva v harmonograme nemá vplyv na rozpočet, lebo sa v nej nepracuje.
+
+\subsection*{Infraštruktúra a ľudské zdroje}
+Tím tvoria štyria riešitelia s kapacitou 480 hodín. Pracuje sa na vlastných laptopoch a mobilných zariadeniach, na testovanie slúži jedno zariadenie s Androidom zo zdrojov projektu. Údaje sa zbierajú na cloud serveri u poskytovateľa Hetzner, vývoj a riadenie podporujú nástroje Jira a GitHub. Fakulta poskytuje prístup k dobrovoľníkom z prvého ročníka na testovanie. Infraštruktúra je dostatočná pre rozsah projektu.
 
 \end{document}
