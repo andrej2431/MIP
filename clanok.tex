@@ -64,29 +64,29 @@
 \maketitle
 
 \section*{Abstrakt}
-Projekt PASS sa zameriava na problém digitálneho vyrušovania pozornosti študentov počas učenia. Mobilné telefóny sú častým distraktorom nielen kvôli notifikáciám, ale aj vďaka spontánnemu otváraniu aplikácií.
+Projekt PASS sa zameriava na problém digitálneho vyrušovania pozornosti študentov počas učenia. Mobilné telefóny sú častým distraktorom nielen pre notifikácie, ale aj pre spontánne otváranie aplikácií.
 
-Hlavným cieľom projektu je navrhnúť koncept mobilnej aplikácie určenej na zber, spracovanie a vizualizáciu údajov o rušení pozornosti počas učenia. Na základe identifikácie individuálnych vzorcov správania bude možné navrhnúť používateľovi vhodné metódy a cielené opatrenia pre zníženie vplyvu rušivých digitálnych stimulov a návykov.
+Hlavným cieľom projektu je navrhnúť, vyvinúť a v praxi overiť prototyp mobilnej aplikácie pre Android určenej na zber, spracovanie a vizualizáciu údajov o rušení pozornosti počas učenia. Na základe identifikácie individuálnych vzorcov správania bude možné navrhnúť používateľovi vhodné metódy a cielené opatrenia pre zníženie vplyvu rušivých digitálnych stimulov a návykov.
 
 Projekt bude zahŕňať analýzu existujúcich riešení a súčasnej situácie výskumu v oblasti digitálneho rozptyľovania, návrh na efektívne vyhodnocovanie zozbieraných údajov a ich vzťahu s reakciami používateľa. Na rozdiel od bežných nástrojov založených na plošnom blokovaní notifikácií bude aplikácia PASS založená na individuálnom správaní a reakcii na konkrétne podnety, pričom bude používateľ informovaný o podvedomej manipulácii s mobilným telefónom a vyhľadávaní rozptýlenia.
 
 Navrhnutá aplikácia bude mať jednoduché používateľské rozhranie, s dvomi základnými maskami: Profil a Štúdium. Funkcia Štúdium aktivuje režim zberu dát a zapne reštrikcie podľa nastavení v sekcii Profil. Aplikácia zozbiera informácie o využívaní iných aplikácií, notifikáciách a reakciách používateľa. Po ukončení režimu Štúdium aplikácia uloží nazbierané údaje, spracuje ich a vyhodnotené informácie vráti do sekcie Profil, kde ich používateľ môže sledovať a rozhodovať o nasledujúcich opatreniach. Medzi ďalšie funkcionality budú patriť aj dlhodobé výsledky formou grafov, kalendár štúdia, body za nepretržitú sériu študijných relácií a časovače.
 
-Výsledkom bude koncept mobilnej aplikácie na systematickú podporu sústredenia počas štúdia, pričom rozhodnutia o konkrétnych krokoch a obmedzeniach aplikácií a notifikácií ostávajú vždy konečným rozhodnutím používateľa.
+Výsledkom bude prototyp mobilnej aplikácie overený pri reálnom štúdiu študentov, ktorý systematicky podporuje sústredenie počas štúdia, pričom rozhodnutia o konkrétnych krokoch a obmedzeniach aplikácií a notifikácií ostávajú vždy konečným rozhodnutím používateľa.
 
 \section{Úvod}
 
-Častá kontrola mobilného telefónu, ako aj jeho dlhodobé používanie zvyšujú mentálne úsilie, čím narušujú proces učenia~\cite{Liao2026}. Dôsledkom neregulovaného správania na základe prichádzajúcich upozornení sú dokázané zhoršené akademické výsledky študentov~\cite[str.~18:20]{Kim2021}. Negatívny vzťah medzi používaním smartfónu a učením potvrdzujú aj metaanalýzy~\cite{Sunday2021, Hsieh2025}. Podľa jednej z nich je tento vzťah najvýraznejší pri multitaskingu so smartfónom počas výučby~\cite[str.~1]{Hsieh2025}.
+Častá kontrola mobilného telefónu, ako aj jeho dlhodobé používanie zvyšujú mentálne úsilie, čím narušujú proces učenia~\cite{Liao2026}. Neregulované reagovanie na prichádzajúce upozornenia súvisí so zhoršenými akademickými výsledkami študentov~\cite[str.~18:20]{Kim2021}. Negatívny vzťah medzi používaním smartfónu a učením potvrdzujú aj metaanalýzy~\cite{Sunday2021, Hsieh2025}. Podľa jednej z nich je tento vzťah najvýraznejší pri multitaskingu so smartfónom počas výučby~\cite[str.~1]{Hsieh2025}.
 
-Našu prácu motivoval aj ďalší výskum, ktorý ukázal, že používanie smartfónu počas  vyučovacej hodiny, kde bol výskum realizovaný, nie je jednorazové správanie, ale proces, ktorý ovplyvňujú vonkajšie podnety aj vnútorný stav študenta. Častejšie používanie telefónu spôsobovali vonkajšie podnety, ako sú notifikácie, a tiež osobná pozornosť voči telefónu. Dlhšie používanie sa však objavilo aj bez vonkajších podnetov, a to vplyvom osobných návykov a pozornosti voči telefónu. Preto plošné odstránenie notifikácií samo o sebe nemusí vyrušovanie znížiť, ako sa všeobecne predpokladá. Na učenie mala väčší vplyv priemerná dĺžka jedného použitia telefónu než jeho frekvencia, takže je vhodné sledovať ich oddelene~\cite{Liao2026}.
+Našu prácu motivoval aj ďalší výskum, ktorý ukázal, že používanie smartfónu počas vyučovacej hodiny, kde bol výskum realizovaný, nie je jednorazové správanie, ale proces, ktorý ovplyvňujú vonkajšie podnety aj vnútorný stav študenta. Častejšie používanie telefónu spôsobovali vonkajšie podnety, ako sú notifikácie, a tiež osobná pozornosť voči telefónu. Dlhšie používanie sa však objavilo aj bez vonkajších podnetov, a to vplyvom osobných návykov a pozornosti voči telefónu. Preto plošné odstránenie notifikácií samo o sebe nemusí vyrušovanie znížiť, ako sa všeobecne predpokladá. Na učenie mala väčší vplyv priemerná dĺžka jedného použitia telefónu než jeho frekvencia, takže je vhodné sledovať ich oddelene~\cite{Liao2026}.
 
-Priestor pre implementáciu nášho riešenia sa teda otvára, pretože problém, ktorý sa doteraz mohol zdať vyriešený stíšením upozornení naberá po dôsledných výskumoch nový rozmer. Aj autori iného výskumu, citovaného v našej práci, potvrdzujú, že ich výsledky ponúkajú nové poznatky pre návrh inteligentných systémov riadenia rozptýlenia v kontexte učenia~\cite[str.~18:20]{Kim2021}.
+Problém, ktorý sa mohol zdať vyriešený stíšením upozornení, sa tak podľa novších výskumov ukazuje ako zložitejší, a to otvára priestor pre naše riešenie. Aj autori iného výskumu, citovaného v našej práci, potvrdzujú, že ich výsledky ponúkajú nové poznatky pre návrh inteligentných systémov riadenia rozptýlenia v kontexte učenia~\cite[str.~18:20]{Kim2021}.
 
 Cieľom projektu PASS je navrhnúť mobilnú aplikáciu, ktorá bude monitorovať nielen prijaté notifikácie, ale predovšetkým reakcie používateľa a jeho následné digitálne správanie počas učenia. Na základe získaných údajov aplikácia identifikuje individuálne vzorce správania a navrhne personalizované opatrenia na obmedzenie digitálneho vyrušovania. O ich zavedení do nastavení zariadenia a aplikácií bude rozhodovať samotný používateľ. Cieľom projektu teda nie je iba blokovanie notifikácií počas učenia, ale predovšetkým personalizácia digitálneho prostredia podľa potrieb a návykov konkrétneho študenta.
 
 \section{Súvisiace práce}
 
-Digitálne zariadenia predstavujú počas učenia významný zdroj rozptýlenia, a tak môžu negatívne ovplyvňovať aj samotné výsledky učenia~\cite{May2018, Martin2025}. Napríklad výskum Kima a kol.~\cite{Kim2021} ukázal, že spôsob, akým študenti reagovali na notifikácie mal priamy vplyv na ich študijné výsledky. Študenti, ktorí dokázali ignorovať upozornenia mali výsledky lepšie. Reakcie nasledované dlhšími reláciami používania sa ukázali ako škodlivé. Autori výskumu súhlasia s tým, že smartfóny môžu byť užitočným nástrojom na štúdium, zároveň však upozorňujú, že notifikácie môžu byť spúšťačom ich nadmerného používania~\cite[str.~18:20]{Kim2021}.
+Digitálne zariadenia predstavujú počas učenia významný zdroj rozptýlenia, a tak môžu negatívne ovplyvňovať aj samotné výsledky učenia~\cite{May2018, Martin2025}. Napríklad výskum Kima a kol.~\cite{Kim2021} ukázal, že spôsob, akým študenti reagovali na notifikácie, mal priamy vplyv na ich študijné výsledky. Študenti, ktorí dokázali ignorovať upozornenia, mali lepšie výsledky. Reakcie nasledované dlhšími reláciami používania sa ukázali ako škodlivé. Autori výskumu súhlasia s tým, že smartfóny môžu byť užitočným nástrojom na štúdium, zároveň však upozorňujú, že notifikácie môžu byť spúšťačom ich nadmerného používania~\cite[str.~18:20]{Kim2021}.
 
 Výskum, ktorý uskutočnili Talypova a kol.~\cite{Talypova2025}, sa zameral na to, ako sa ľudia pri práci rozptyľujú pri používaní viacerých zariadení. Autori zistili, že schopnosť udržať pozornosť pri jednej úlohe sa neustále skracuje. Dôležité pritom je, akým smerom prebieha prechod medzi činnosťami: prepnutie na aktivitu, ktorá podporuje prácu, sa líši od prepnutia na rušivú aktivitu. Na sústredenie vplývajú aj osobnostné črty, najmä svedomitosť, naliehavosť pri negatívnych emóciách a prívetivosť. Koncentráciu ďalej zhoršuje denná doba, stres a únava. Autori preto odporúčajú vytvárať systémy, ktoré rozpoznajú možné vyrušenie vopred, dokážu odložiť notifikácie a pritom ponechajú používateľovi kontrolu nad vlastným správaním~\cite{Talypova2025}.
 
@@ -100,9 +100,9 @@ Pri monitorovaní skúmanej oblasti sme sa okrem samotného problému zamerali a
 
 Vo vzdelávaní sa stratégie prevencie digitálneho rozptýlenia týkajú najmä prostredia triedy, napríklad zákazu zariadení vo výučbe či stíšenia upozornení, a použitie nástrojov digitálnej sebakontroly sa objavilo iba v jednej z 26~analyzovaných štúdií~\cite[str.~3441]{Martin2025}.
 
-Prehľad 28~intervencií digitálnej sebakontroly opisuje napríklad aplikáciu PomodoLock, ktorá blokovala rušivé aplikácie v 25-minútových intervaloch, aplikáciu Goalkeeper, ktorá po prekročení časového cieľa zamkla zariadenie, či aplikáciu TimeAware zobrazujúcu čas strávený na zariadení~\cite[str.~1222]{Biedermann2021}. Účinné boli najmä obmedzenia, ktoré nebolo možné ľahko obísť~\cite[str.~1226]{Biedermann2021}. Monitorovanie sa v týchto nástrojoch obmedzovalo prevažne na začiatok a trvanie aktivity~\cite[str.~1221]{Biedermann2021}, a preto nerozlišovalo, či bola aplikácia otvorená v reakcii na notifikáciu, alebo spontánne.
+Prehľad 28~intervencií digitálnej sebakontroly opisuje napríklad aplikáciu PomodoLock, ktorá blokovala rušivé aplikácie v 25-minútových intervaloch, aplikáciu Goalkeeper, ktorá po prekročení časového cieľa zamkla zariadenie, či aplikáciu TimeAware zobrazujúcu čas strávený na zariadení~\cite[str.~1222]{Biedermann2021}. Účinné boli najmä obmedzenia, ktoré nebolo možné ľahko obísť~\cite[str.~1226]{Biedermann2021}. Monitorovanie sa v týchto nástrojoch obmedzovalo prevažne na začiatok a trvanie aktivity~\cite[str.~1221]{Biedermann2021} a zdroj neuvádza, že by niektorý z nich rozlišoval, či bola aplikácia otvorená v reakcii na notifikáciu, alebo spontánne.
 
-Originalita PASS spočíva v troch prvkoch. Aplikácia rozlišuje vyrušenie vyvolané notifikáciou od spontánneho otvorenia aplikácie a sleduje aj reakciu na notifikáciu a správanie po nej. Sledovanie zahŕňa nielen čas učenia, ale aj prestávky. Štatistiky napokon nie sú samostatnou intervenciou, keďže samotné zvyšovanie povedomia bolo takmer neúčinné~\cite[str.~1217]{Biedermann2021}, ale slúžia ako podklad pre obmedzenia, ktoré si používateľ sám zvolí. Všetky tieto funkcie PASS spája v jednej aplikácii, zatiaľ čo napríklad účastníci spomínanej randomizovanej štúdie používali tri samostatné aplikácie~\cite[str.~9]{Throuvala2020}. Porovnanie s vybranými nástrojmi uvádza tabuľka~\ref{tab:porovnanie}.
+Originalita PASS spočíva v troch prvkoch, ktoré opisy existujúcich nástrojov neuvádzajú. Aplikácia rozlišuje vyrušenie vyvolané notifikáciou od spontánneho otvorenia aplikácie a sleduje aj reakciu na notifikáciu a správanie po nej. Sledovanie zahŕňa nielen čas učenia, ale aj prestávky. Štatistiky napokon nie sú samostatnou intervenciou, keďže samotné zvyšovanie povedomia bolo takmer neúčinné~\cite[str.~1217]{Biedermann2021}, ale slúžia ako podklad pre obmedzenia, ktoré si používateľ sám zvolí a ktoré sa počas štúdia dôsledne vynucujú. Všetky tieto funkcie PASS spája v jednej aplikácii, zatiaľ čo napríklad účastníci spomínanej randomizovanej štúdie používali tri samostatné aplikácie~\cite[str.~9]{Throuvala2020}. Porovnanie s vybranými nástrojmi uvádza tabuľka~\ref{tab:porovnanie}.
 
 \begin{table}[H]
 \centering
@@ -115,7 +115,7 @@ Originalita PASS spočíva v troch prvkoch. Aplikácia rozlišuje vyrušenie vyv
 Blokovanie alebo obmedzenie aplikácií & áno & áno & nie & -- & áno \\ \hline
 Štatistiky používania zariadenia & -- & áno & áno & -- & áno \\ \hline
 Vyhradené časové intervaly na prácu & áno & nie & nie & áno & áno \\ \hline
-Rozlíšenie reakcie na notifikáciu a spontánneho otvorenia & nie & nie & nie & -- & áno \\ \hline
+Rozlíšenie reakcie na notifikáciu a spontánneho otvorenia & -- & -- & -- & -- & áno \\ \hline
 Sledovanie správania počas prestávok & -- & -- & -- & -- & áno \\ \hline
 \end{tabularx}
 
@@ -125,7 +125,7 @@ Sledovanie správania počas prestávok & -- & -- & -- & -- & áno \\ \hline
 
 \section{Návrh a fungovanie aplikácie}
 
-Projekt PASS budeme realizovať formou mobilnej aplikácie, ktorá bude určená pre zariadenia s operačnými systémami Android a iOS. Jej hlavnou úlohou bude monitorovať digitálne správanie používateľa počas učenia a prestávok, vyhodnocovať získané údaje a na ich základe navrhovať individuálne opatrenia na zlepšenie sústredenia.
+Projekt PASS budeme realizovať formou mobilnej aplikácie, ktorá bude určená pre zariadenia s operačným systémom Android. Operačný systém iOS aplikáciám tretích strán neposkytuje prístup k notifikáciám iných aplikácií ani export údajov o ich používaní, preto by na ňom hlavnú funkciu aplikácie nebolo možné realizovať. Jej hlavnou úlohou bude monitorovať digitálne správanie používateľa počas učenia a prestávok, vyhodnocovať získané údaje a na ich základe navrhovať individuálne opatrenia na zlepšenie sústredenia.
 
 Aplikácia bude pozostávať z dvoch hlavných častí – Profil a Štúdium. V časti Štúdium používateľ spustí študijnú reláciu, počas ktorej bude prepínať medzi dvomi režimami: Štúdium a Prestávka. Počas oboch režimov bude aplikácia zaznamenávať používanie mobilného zariadenia, prijaté upozornenia a reakcie používateľa na ne. Dôležité je, že zhromažďovanie údajov sa nebude obmedzovať iba na čas učenia. Aplikácia bude sledovať aj priebeh prestávok, pretože ich účelom je regenerácia pozornosti a fyzický či psychický oddych, nie pokračovanie v digitálnej aktivite. Po ukončení študijnej relácie sa získané údaje spracujú a uložia do časti Profil. Používateľ tu bude môcť sledovať svoje digitálne návyky prostredníctvom grafov, štatistík a dlhodobých prehľadov. Na základe týchto informácií aplikácia identifikuje najčastejšie zdroje vyrušovania a navrhne používateľovi vhodné opatrenia. Ich zavedenie bude závisieť od jeho vlastného rozhodnutia. Schému fungovania znázorňuje obrázok~\ref{fig:schema}.
 
@@ -142,9 +142,11 @@ Základom fungovania PASS bude zhromažďovanie údajov o digitálnom správaní
 
 Medzi sledované údaje budú patriť prijaté upozornenia, ich počet a aplikácie, z ktorých pochádzajú. Sledovať budeme aj reakcie na upozornenia, čas, ktorý uplynul od ich prijatia po reakciu, a správanie po reakcii na upozornenie.
 
-Keďže používanie digitálnych distraktorov sa nevyskytuje len vďaka notifikáciam~\cite{Liao2026, Talypova2025}, sledovať budeme aj samostatné otváranie aplikácií. Sú to prípady, keď používateľ otvorí inú aplikáciu bez toho, aby ho k tomu podnietilo prichádzajúce upozornenie.
+Keďže používanie digitálnych distraktorov sa nevyskytuje len v dôsledku notifikácií~\cite{Liao2026, Talypova2025}, sledovať budeme aj samostatné otváranie aplikácií. Sú to prípady, keď používateľ otvorí inú aplikáciu bez toho, aby ho k tomu podnietilo prichádzajúce upozornenie.
 
-Rátame aj s možnosťou, že študent pri učení využíva telefón aj na samotné štúdium. V tomto prípade budeme sledovať pracovné nástroje a aplikácie určené na štúdium vo vzťahu so sociálnymi sieťami a inými nežiaducimi aplikáciami.
+Rátame aj s možnosťou, že študent pri učení využíva telefón aj na samotné štúdium. V tomto prípade budeme sledovať pracovné nástroje a aplikácie určené na štúdium vo vzťahu k sociálnym sieťam a iným nežiaducim aplikáciám. Študijné aplikácie si používateľ označí v sekcii Profil.
+
+Za vyrušenie považujeme každé otvorenie aplikácie, ktorú používateľ neoznačil ako študijnú, počas režimu Štúdium. Vyrušenia ďalej rozdeľujeme na vyvolané notifikáciou a spontánne, teda bez predchádzajúcej notifikácie.
 
 Zaznamenávať budeme aj dlhodobé správanie. Budú to napríklad zmeny v používaní aplikácií a reakcie na upozornenia v priebehu viacerých dní a študijných relácií. Získané údaje sa následne spracujú do prehľadných štatistík a vizualizácií. Používateľ bude môcť sledovať napríklad pomer prijatých a otvorených upozornení, priemerný čas reakcie podľa jednotlivých aplikácií, rozdelenie času stráveného v aplikáciách či vývoj ich používania v priebehu viacerých dní.
 
@@ -156,7 +158,7 @@ Hlavným prínosom PASS nebude automatické blokovanie aplikácií a upozornení
 
 Na rozdiel od bežných režimov sústredenia, ktoré umožňujú najmä plošné vypnutie upozornení alebo časové obmedzenie používania aplikácií~\cite[str.~1218]{Biedermann2021}, PASS bude vychádzať z individuálneho správania študenta. Na základe zozbieraných údajov mu odporučí konkrétne opatrenia, napríklad vypnutie upozornení z aplikácií, ktoré ho najčastejšie vyrušujú, alebo ich úplné obmedzenie počas študijnej relácie.
 
-Používateľ však bude mať vždy konečné rozhodnutie. Nie každé upozornenie je totiž zbytočné a nie každá aplikácia predstavuje počas učenia rušivý prvok. Niektorí študenti potrebujú byť dostupní kvôli práci, rodine, blízkym osobám alebo zdravotným pripomienkam. PASS preto nebude automaticky obmedzovať všetky aplikácie, ale umožní používateľovi vybrať si, ktoré odporúčania chce prijať a akým spôsobom si chce zariadenie prispôsobiť. Keďže samotné zvyšovanie povedomia býva málo účinné~\cite[str.~1217]{Biedermann2021}, každé odporúčanie bude sprevádzať konkrétne nastavenie, ktoré môže používateľ priamo aktivovať.
+Používateľ však bude mať vždy konečné rozhodnutie. Nie každé upozornenie je totiž zbytočné a nie každá aplikácia predstavuje počas učenia rušivý prvok. Niektorí študenti potrebujú byť dostupní pre prácu, rodinu či blízke osoby alebo dostávať zdravotné pripomienky. PASS preto nebude automaticky obmedzovať všetky aplikácie, ale umožní používateľovi vybrať si, ktoré odporúčania chce prijať a akým spôsobom si chce zariadenie prispôsobiť. Keďže samotné zvyšovanie povedomia býva málo účinné~\cite[str.~1217]{Biedermann2021}, každé odporúčanie bude sprevádzať konkrétne nastavenie, ktoré môže používateľ priamo aktivovať. Obmedzenia, ktoré si používateľ zvolí, sa počas študijnej relácie budú dôsledne vynucovať a nebude ich možné jednoducho vypnúť. Zmeniť ich bude možné až po skončení relácie.
 
 Aplikácia sa bude snažiť zlepšovať aj kvalitu prestávok. Ich účelom nie je iba prerušenie učenia, ale predovšetkým odpočinok a regenerácia pozornosti. PASS preto bude používateľa motivovať, aby prestávky netrávil nekonečným prezeraním sociálnych sietí a iných aplikácií, ale venoval ich aktivitám podporujúcim fyzickú a psychickú pohodu. Môže ísť napríklad o pitie vody, krátku prechádzku, pohyb, oddych alebo uspokojenie základných fyzických potrieb. Používateľ si zároveň bude môcť prispôsobiť dĺžku prestávok, nastavovať časové obmedzenia a určiť minimálny čas učenia pred ďalšou prestávkou.
 
@@ -164,7 +166,7 @@ Dlhodobým cieľom je, aby používateľ postupne získal lepší prehľad o vla
 
 \section{Implementácia a experiment}
 
-Realizácia projektu je rozvrhnutá do piatich etáp v celkovom trvaní približne troch mesiacov (tabuľka~\ref{tab:harmonogram}). Testovanie sa uskutoční v dvoch vlnách na vzorke 30~dobrovoľníkov z prvého ročníka bakalárskeho štúdia. Prvá vlna je zameraná na funkčnosť a použiteľnosť prototypu, druhá na jeho vplyv na sústredenie a študijné výsledky. Pred začiatkom testovania sa so súhlasom účastníkov zaznamenajú ich doterajšie študijné výsledky. Všetky zozbierané údaje budú anonymizované.
+Realizácia projektu je rozvrhnutá do piatich etáp v celkovom trvaní približne štyroch mesiacov (tabuľka~\ref{tab:harmonogram}). Prvá etapa obsahuje aj trojtýždňovú časovú rezervu pred začiatkom testovania. Testovanie sa uskutoční v dvoch vlnách počas výučby letného semestra. Zapojí sa 36~dobrovoľníkov z prvého ročníka bakalárskeho štúdia s telefónom s Androidom a cieľom je, aby obe vlny dokončilo aspoň 30 z nich. V prvej vlne aplikácia údaje iba zaznamenáva a zobrazuje štatistiky, bez odporúčaní, obmedzení a bodov za sériu relácií, a overuje sa jej funkčnosť a použiteľnosť. V druhej vlne aplikácia odporúča opatrenia, ktoré si používateľ môže aktivovať, a overuje sa jej vplyv na sústredenie. Obe vlny trvajú dva týždne a medzi nimi aplikácia údaje nezbiera. Ako východisko účastníci v dotazníku uvedú svoje študijné výsledky zo zimného semestra. Údaje budú počas projektu pseudonymizované: aplikácia ich odosiela len s náhodným identifikátorom a zverejnená sada údajov bude anonymizovaná.
 
 \begin{table}[H]
 \centering
@@ -174,11 +176,11 @@ Realizácia projektu je rozvrhnutá do piatich etáp v celkovom trvaní približ
 \begin{tabularx}{\linewidth}{|l|l|X|}
 \hline
 \multicolumn{1}{|e|}{Začiatok etapy} & \multicolumn{1}{|e|}{Koniec etapy} & \multicolumn{1}{|e|}{Názov etapy}\\ \hline
-1.1.2027  & 31.1.2027 & Vývoj prototypu aplikácie \\ \hline
-1.2.2027 & 14.2.2027 & 1. vlna testovania prototypu \\ \hline
-15.2.2027 & 14.3.2027 & Zlepšenie prototypu \\ \hline
-15.3.2027 & 28.3.2027 & 2. vlna testovania prototypu \\ \hline
-29.3.2027 & 4.4.2027 & Záverečné vylepšenia a zhotovenie výsledkov testovania \\ \hline
+1.1.2027 & 21.2.2027 & Vývoj prototypu aplikácie, príprava servera a príprava testovania (nábor, súhlasy, dotazník) \\ \hline
+22.2.2027 & 7.3.2027 & 1. vlna testovania prototypu \\ \hline
+8.3.2027 & 4.4.2027 & Zlepšenie prototypu \\ \hline
+5.4.2027 & 18.4.2027 & 2. vlna testovania prototypu \\ \hline
+19.4.2027 & 2.5.2027 & Záverečné vylepšenia, vyhodnotenie testovania a záverečná správa \\ \hline
 
 \end{tabularx}
 \end{adjustwidth}
@@ -187,36 +189,37 @@ Realizácia projektu je rozvrhnutá do piatich etáp v celkovom trvaní približ
 
 \section{Plán vyhodnotenia}
 
-Úspešnosť projektu sa bude posudzovať na základe troch zdrojov údajov: záznamov aplikácie, dotazníka vyplneného po každej vlne testovania a výsledkov účastníkov v testoch. Údaje zbierané priamo aplikáciou umožňujú objektívne meranie správania, ktoré nie je ovplyvnené nepresným spomínaním respondentov~\cite[str.~1]{Hsieh2025}. Dotazník je napriek tomu potrebný, pretože zachytáva subjektívne vnímanie sústredenia a použiteľnosti aplikácie. Porovnanie oboch typov údajov je dôležité aj preto, že študenti svoj výkon pri vyrušovaní odhadujú nepresne~\cite{May2018, Graben2022b}.
+Úspešnosť projektu sa bude posudzovať na základe troch zdrojov údajov: záznamov aplikácie, dotazníka vyplneného po každej vlne testovania a študijných výsledkov (body z priebežného hodnotenia a zápočtových testov zo spoločných povinných predmetov 1. ročníka v letnom semestri napísaných do konca 2. vlny, ktoré účastníci uvedú v dotazníku po 2. vlne). Údaje zbierané priamo aplikáciou umožňujú objektívne meranie správania, ktoré nie je ovplyvnené nepresným spomínaním respondentov~\cite[str.~1]{Hsieh2025}. Dotazník je napriek tomu potrebný, pretože zachytáva subjektívne vnímanie sústredenia a použiteľnosti aplikácie. Porovnanie oboch typov údajov je dôležité aj preto, že študenti svoj výkon pri vyrušovaní odhadujú nepresne~\cite{May2018, Graben2022b}.
 
-Prvá vlna testovania overí, či aplikácia spoľahlivo zaznamenáva študijné relácie, prijaté notifikácie a otváranie aplikácií a či je pre účastníkov zrozumiteľná. Zistené chyby a pripomienky z dotazníka sa premietnu do úprav prototypu. Druhá vlna je zameraná na vplyv aplikácie na správanie počas učenia. Ukazovatele správania sa porovnávajú medzi prvým a posledným týždňom používania u toho istého účastníka, čím sa zohľadnia individuálne rozdiely medzi študentmi. Priemerná dĺžka jedného použitia telefónu sa sleduje oddelene od počtu použití, keďže má na učenie väčší vplyv~\cite{Liao2026}. Sledovanie prestávok umožní overiť, či ich používateľ skutočne využíva na oddych.
+Prvá vlna testovania overí, či aplikácia spoľahlivo zaznamenáva študijné relácie, prijaté notifikácie a otváranie aplikácií a či je pre účastníkov zrozumiteľná. Zistené chyby a pripomienky z dotazníka sa premietnu do úprav prototypu. Druhá vlna je zameraná na vplyv aplikácie na správanie počas učenia. Ukazovatele správania z druhej vlny, keď aplikácia odporúča opatrenia, sa porovnávajú s prvou vlnou, keď aplikácia údaje iba zaznamenáva, a to u toho istého účastníka, čím sa zohľadnia individuálne rozdiely medzi študentmi. Keďže 2. vlna prebieha neskôr v semestri, rozdiel môže čiastočne ovplyvniť aj zmena študijnej záťaže. Dotazník po každej vlne preto obsahuje otázku na vnímanú záťaž a výsledky sa interpretujú s týmto ohľadom. Samotné zobrazenie štatistík v prvej vlne by nemalo správanie výrazne meniť, keďže zvyšovanie povedomia bolo v doterajších štúdiách takmer neúčinné~\cite[str.~1217]{Biedermann2021}. Priemerná dĺžka jedného použitia telefónu sa sleduje oddelene od počtu použití, keďže má na učenie väčší vplyv~\cite{Liao2026}. Sledovanie prestávok umožní overiť, či ich používateľ skutočne využíva na oddych.
 
 Okrem kvantitatívnych ukazovateľov sa vyhodnotí, ktoré odporúčania účastníci prijali a ktoré odmietli. Dotazník bude obsahovať aj otázku na dôvod odmietnutia, napríklad potrebu zostať dostupný pre rodinu alebo prácu. Tieto údaje ukážu, či sú odporúčania aplikácie primerané reálnym potrebám študentov.
 
-Merateľné ciele projektu uvádza tabuľka~\ref{tab:ciele}. Cieľové hodnoty predstavujú návrh autorov a po prvej vlne testovania môžu byť spresnené.
+Merateľné ciele projektu uvádza tabuľka~\ref{tab:ciele}. Zmeny ukazovateľov C3 až C5 sa počítajú pre každého účastníka ako relatívna zmena oproti jeho hodnote z 1. vlny a cieľ sa posudzuje podľa mediánu týchto zmien. Zmena C6 sa udáva v percentuálnych bodoch. Cieľové hodnoty predstavujú návrh autorov a po prvej vlne testovania môžu byť spresnené.
 
 \begin{table}[H]
 \centering
 \small
 \caption{Merateľné ciele projektu}
 \label{tab:ciele}
-\begin{tabularx}{\linewidth}{|X|l|l|}
+\begin{tabularx}{\linewidth}{|l|X|l|l|l|}
 \hline
-\multicolumn{1}{|e|}{Ukazovateľ} & \multicolumn{1}{e|}{Zdroj údajov} & \multicolumn{1}{e|}{Cieľová hodnota} \\ \hline
-Podiel bezchybne zaznamenaných študijných relácií & aplikácia & aspoň 95\,\% \\ \hline
-Hodnotenie použiteľnosti (škála 1 -- 5) & dotazník & priemer aspoň 4 \\ \hline
-Počet vyrušení za hodinu štúdia & aplikácia & pokles aspoň o 20\,\% \\ \hline
-Podiel otvorených notifikácií počas štúdia & aplikácia & pokles aspoň o 20\,\% \\ \hline
-Priemerná dĺžka jedného použitia telefónu & aplikácia & pokles aspoň o 15\,\% \\ \hline
-Podiel prestávok bez používania telefónu & aplikácia & nárast aspoň o 15\,\% \\ \hline
-Podiel účastníkov, ktorí prijali aspoň jedno odporúčanie & aplikácia & aspoň 70\,\% \\ \hline
-Subjektívne hodnotenie sústredenia (škála 1 -- 5) & dotazník & zlepšenie oproti začiatku \\ \hline
+\multicolumn{1}{|e|}{} & \multicolumn{1}{e|}{Ukazovateľ} & \multicolumn{1}{e|}{Zdroj údajov} & \multicolumn{1}{e|}{Vlna} & \multicolumn{1}{e|}{Cieľová hodnota} \\ \hline
+C1 & Podiel študijných relácií zaznamenaných celých, bez straty údajov & aplikácia & 1. a 2. & aspoň 95\,\% \\ \hline
+C2 & Hodnotenie použiteľnosti (škála 1 -- 5) & dotazník & 1. & priemer aspoň 4 \\ \hline
+C3 & Počet vyrušení za hodinu štúdia & aplikácia & 2. oproti 1. & pokles aspoň o 20\,\% \\ \hline
+C4 & Počet spontánnych vyrušení (bez predchádzajúcej notifikácie) za hodinu štúdia & aplikácia & 2. oproti 1. & pokles aspoň o 15\,\% \\ \hline
+C5 & Priemerná dĺžka jedného použitia telefónu & aplikácia & 2. oproti 1. & pokles aspoň o 15\,\% \\ \hline
+C6 & Podiel prestávok bez používania telefónu (okrem aplikácie PASS) & aplikácia & 2. oproti 1. & nárast aspoň o 10 p.\,b. \\ \hline
+C7 & Podiel účastníkov, ktorí prijali aspoň jedno odporúčanie & aplikácia & 2. & aspoň 70\,\% \\ \hline
+C8 & Účastníci, ktorí dokončili obe vlny & aplikácia & 1. a 2. & aspoň 30 z 36 \\ \hline
+C9 & Subjektívne hodnotenie sústredenia (škála 1 -- 5) & dotazník & 2. oproti 1. & zlepšenie priemeru aspoň o 0,5 \\ \hline
 \end{tabularx}
 \end{table}
 
-Projekt sa bude považovať za úspešný, ak prototyp v prvej vlne splní kritériá funkčnosti a použiteľnosti a v druhej vlne sa dosiahnu aspoň tri zo štyroch cieľov v oblasti správania. Študijné výsledky účastníkov sa porovnajú s ich predchádzajúcimi výsledkami a s kontrolnou skupinou študentov rovnakého ročníka, ktorí aplikáciu nepoužívajú. Kontrolná skupina je potrebná, pretože doterajšie štúdie nástrojov digitálnej sebakontroly mali často malé vzorky a krátke trvanie, čo znižuje spoľahlivosť ich záverov~\cite[str.~1217]{Biedermann2021}.
+Projekt sa bude považovať za úspešný, ak sa v prvej vlne splnia ciele C1 a C2 (funkčnosť a použiteľnosť) a v druhej vlne sa dosiahnu aspoň tri zo štyroch cieľov v oblasti správania C3 až C6. Študijné výsledky účastníkov sa porovnajú s ich výsledkami zo zimného semestra a s kontrolnou skupinou 30 študentov rovnakého ročníka, ktorí aplikáciu nepoužívajú. Kontrolná skupina po 2. vlne vyplní krátky dotazník, v ktorom uvedie body z rovnakých testov a výsledky zo zimného semestra. Slúži len na porovnanie študijných výsledkov, keďže od nej nie sú k dispozícii údaje z aplikácie. Bez kontrolnej skupiny by nebolo možné odlíšiť vplyv aplikácie od zmien, ktoré by nastali aj bez nej, napríklad pre rozdielnu náročnosť semestrov.
 
-Očakávame, že významnú časť vyrušení budú tvoriť spontánne otvorenia aplikácií bez predchádzajúcej notifikácie. Vo výskume pracovného prostredia tvorili vyrušenia iniciované samotným človekom takmer 60\,\% času mimo hlavnej úlohy~\cite{Talypova2025}. Ak sa tento predpoklad potvrdí aj u študentov, bude to ďalší argument proti riešeniam založeným výlučne na stíšení notifikácií. Vzhľadom na malú vzorku a slabý vzťah medzi používaním smartfónu a študijnými výsledkami uvádzaný v metaanalýzach ~\cite{Sunday2021, Hsieh2025} sa zmena študijných výsledkov bude vyhodnocovať iba orientačne. Celkový čas používania telefónu sa bude sledovať, no nebude hlavným ukazovateľom, keďže niektoré intervencie znížili rozptýlenie bez toho, aby sa tento čas zmenil~\cite{Throuvala2020, Brockmeier2025}.
+Očakávame, že významnú časť vyrušení budú tvoriť spontánne otvorenia aplikácií bez predchádzajúcej notifikácie. Vo výskume pracovného prostredia tvorili vyrušenia iniciované samotným človekom takmer 60\,\% času mimo hlavnej úlohy~\cite{Talypova2025}. Ak sa tento predpoklad potvrdí aj u študentov, bude to ďalší argument proti riešeniam založeným výlučne na stíšení notifikácií. Vzhľadom na malú vzorku, samostatne uvádzané výsledky a slabý vzťah medzi používaním smartfónu a študijnými výsledkami uvádzaný v metaanalýzach~\cite{Sunday2021, Hsieh2025} sa zmena študijných výsledkov bude vyhodnocovať iba orientačne. Celkový čas používania telefónu sa bude sledovať, no nebude hlavným ukazovateľom, keďže niektoré intervencie znížili rozptýlenie bez toho, aby sa tento čas zmenil~\cite{Throuvala2020, Brockmeier2025}.
 
 \section{Prínos projektu}
 
@@ -230,11 +233,11 @@ Prínos projektu presahuje aj obdobie štúdia. Vo výskume, v ktorom kalendár 
 
 \section{Záver a možné rozšírenia projektu}
 
-Projekt PASS overuje, či personalizovaný prístup založený na skutočnom správaní študenta dokáže znížiť digitálne vyrušovanie počas učenia účinnejšie ako plošné stíšenie notifikácií. Na rozdiel od existujúcich nástrojov (tabuľka~\ref{tab:porovnanie}) aplikácia rozlišuje vyrušenia vyvolané notifikáciou od spontánneho otvárania aplikácií a sleduje aj priebeh prestávok. Očakávaným výsledkom je overený prototyp mobilnej aplikácie a súbor anonymizovaných údajov o študijných návykoch.
+Projekt PASS overuje, či personalizovaný prístup založený na skutočnom správaní študenta dokáže znížiť digitálne vyrušovanie počas učenia účinnejšie ako plošné stíšenie notifikácií. Aplikácia rozlišuje vyrušenia vyvolané notifikáciou od spontánneho otvárania aplikácií a sleduje aj priebeh prestávok, teda funkcie, ktoré zdroje pri porovnávaných nástrojoch neuvádzajú (tabuľka~\ref{tab:porovnanie}). Očakávaným výsledkom je overený prototyp mobilnej aplikácie a súbor anonymizovaných údajov o študijných návykoch.
 
-Hlavné riziká projektu predstavujú ignorovanie odporúčaní, ochrana osobných údajov a technické obmedzenia platforiem. Prvé riziko vyplýva zo zistenia, že ľahko obíditeľné obmedzenia používatelia rýchlo vypínajú~\cite[str.~1217]{Biedermann2021}. Ochrana údajov bude zabezpečená ich anonymizáciou a zverejnením zdrojového kódu. Rozsah údajov, ku ktorým majú aplikácie prístup, sa medzi operačnými systémami Android a iOS líši, a preto bude v prvej etape vývoja overený na oboch platformách.
+Hlavné riziká projektu predstavujú ignorovanie odporúčaní, ochrana osobných údajov a technické obmedzenia platforiem. Prvé riziko vyplýva zo zistenia, že ľahko obíditeľné obmedzenia používatelia rýchlo vypínajú~\cite[str.~1217]{Biedermann2021}. PASS ho rieši tak, že si používateľ obmedzenia vyberá sám, no počas študijnej relácie sa vybrané obmedzenia dôsledne vynucujú a nedajú sa jednoducho obísť. Ochrana údajov bude zabezpečená ich pseudonymizáciou počas projektu, anonymizáciou zverejnenej sady údajov a zverejnením zdrojového kódu. Technické obmedzenia platforiem rieši zameranie prototypu na Android, kde sú potrebné údaje dostupné cez systémové rozhrania. Potrebné oprávnenia sa overia hneď na začiatku vývoja.
 
-Projekt je možné ďalej rozšíriť o adaptívne riadenie notifikácií. Skorší výskum ukázal, že systém sa dokáže opakovaným tréningom naučiť preferovaný spôsob upozornenia konkrétneho používateľa a s ďalším používaním sa zlepšovať~\cite{LopezTovar2015}. Ďalším rozšírením je zohľadnenie individuálnych faktorov, ako sú osobnostné črty používateľa, ktoré podľa výskumu ovplyvňujú zapojenie do úlohy aj náchylnosť na vyrušenie~\cite{Talypova2025}.
+Projekt je možné ďalej rozšíriť o verziu pre iOS v rozsahu, ktorý platforma umožní, a o adaptívne riadenie notifikácií. Skorší výskum ukázal, že systém sa dokáže opakovaným tréningom naučiť preferovaný spôsob upozornenia konkrétneho používateľa a s ďalším používaním sa zlepšovať~\cite{LopezTovar2015}. Ďalším rozšírením je zohľadnenie individuálnych faktorov, ako sú osobnostné črty používateľa, ktoré podľa výskumu ovplyvňujú zapojenie do úlohy aj náchylnosť na vyrušenie~\cite{Talypova2025}.
 
 \bibliographystyle{unsrt}
 \bibliography{references}

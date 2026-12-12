@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.9)  12 DEC 2026 21:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.9)  12 DEC 2026 22:33
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -506,17 +506,32 @@ pdfTeX warning (ext4): destination with the same identifier (name{table.2}) has 
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
 l.193 
-      ] [7
+      ]
+Underfull \hbox (badness 1137) in paragraph at lines 217--217
+\T1/FiraSans-OsF/regular/n/10 (+20) me-na-ných ce-lých, bez straty
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 217--217
+[]|\T1/FiraSans-OsF/regular/n/10 (+20) Hodnotenie po-u-ºi-te©-nosti
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 217--217
+[]|\T1/FiraSans-OsF/regular/n/10 (+20) Po£et spon-tán-nych vy-ru-²ení
+ []
+
+[7] [8
 pdfTeX warning (ext4): destination with the same identifier (name{table.3}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.225 P
-       re vzdelÃ¡vacie inÅ¡titÃºcie predstavuje PASS doplnok k doterajÅ¡Ã­m ...] (./clanok.bbl
+l.227 
+      ] (./clanok.bbl
 LaTeX Font Info:    Font shape `T1/FiraSans-OsF/m/it' in size <10.95> not available
 (Font)              Font shape `T1/FiraSans-OsF/regular/it' tried instead on input line 6.
 LaTeX Font Info:    Font shape `T1/FiraSans-OsF/regular/it' will be
 (Font)              scaled to size 10.95pt on input line 6.
- [8]) [9] (./clanok.aux)
+ [9] [10]) [11] (./clanok.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -525,18 +540,18 @@ Package rerunfilecheck Info: File `clanok.out' has not changed.
 (rerunfilecheck)             Checksum: 1741542572F08B68ED070268FD4389C7;1740.
  ) 
 Here is how much of TeX's memory you used:
- 14527 strings out of 469481
- 236886 string characters out of 5469630
- 698947 words of memory out of 5000000
+ 14538 strings out of 469481
+ 237146 string characters out of 5469630
+ 698949 words of memory out of 5000000
  42745 multiletter control sequences out of 15000+600000
- 784274 words of font info for 199 fonts, out of 8000000 for 9000
+ 785264 words of font info for 205 fonts, out of 8000000 for 9000
  24 hyphenation exceptions out of 8191
  75i,17n,80p,1464b,622s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/public/fira/FiraSans-Bold.pfb></usr/share/texmf-dist/fonts/type1/public/fira/FiraSans-Italic.pfb></usr/share/texmf-dist/fonts/type1/public/fira/FiraSans-Regular.pfb>
-Output written on clanok.pdf (9 pages, 228484 bytes).
+Output written on clanok.pdf (11 pages, 232751 bytes).
 PDF statistics:
- 197 PDF objects out of 1000 (max. 8388607)
- 177 compressed objects within 2 object streams
- 41 named destinations out of 1000 (max. 500000)
+ 206 PDF objects out of 1000 (max. 8388607)
+ 184 compressed objects within 2 object streams
+ 43 named destinations out of 1000 (max. 500000)
  47190 words of extra memory for PDF output out of 51595 (max. 10000000)
 
